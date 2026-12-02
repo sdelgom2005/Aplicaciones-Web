@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Codificación para que se vean bien las tildes y la ñ -->
+  <meta charset="UTF-8">
+  <!-- Para que la página se vea bien en el móvil -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Meta descripción y palabras clave para que los buscadores encuentren la página -->
+  <meta name="description" content="Índice con las prácticas del Tema 4 de Aplicaciones Web de 2.º SMR: Ejercicio 1, Ejercicio 2, Ejercicio 4 y Empezar.">
+  <meta name="keywords" content="aplicaciones web, html, css, prácticas, tema 4, smr">
+  <meta name="author" content="Saúl Delgado Gómez">
+  <!-- Título de la página (sale en la pestaña del navegador) -->
+  <title>Aplicaciones Web · Tema 4</title>
+  <!-- Fuente Manrope de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <!-- Enlazo el fichero de estilos del index (está en la misma carpeta que este HTML) -->
+  <link rel="stylesheet" href="estilo index/estilo index.css" type="text/css">
+</head>
+<body>
+  <main>
+    <h1>Trabajos del Tema 4</h1>
+    <p class="author">Saúl Delgado Gómez · 2.º SMR</p>
+
+    <p class="intro">Elige una práctica para abrirla en una página nueva.</p>
+
+    <!-- Lista con todas las prácticas. Cada <li> es una práctica con su enlace a la carpeta -->
+    <ul class="practicas">
+      <!-- Ejercicio 1 -->
+      <li>
+        <a class="practica" href="ejercicio 1/index.html">
+          <!-- Dibujo de la carpeta hecho con SVG (dos formas: la de atrás y la de delante) -->
+          <svg class="carpeta" viewBox="0 0 52 42" aria-hidden="true">
+            <path d="M2 6a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder-back)"/>
+            <path d="M2 14a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder)"/>
+          </svg>
+          <div class="texto">
+            <strong>Ejercicio 1</strong>
+            <span>Práctica 1</span>
+          </div>
+          <span class="abrir">Abrir</span>
+        </a>
+      </li>
+
+      <!-- Ejercicio 2 -->
+      <li>
+        <a class="practica" href="ejercicio 2/index.html">
+          <svg class="carpeta" viewBox="0 0 52 42" aria-hidden="true">
+            <path d="M2 6a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder-back)"/>
+            <path d="M2 14a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder)"/>
+          </svg>
+          <div class="texto">
+            <strong>Ejercicio 2</strong>
+            <span>Práctica 2: listas, div, class e id</span>
+          </div>
+          <span class="abrir">Abrir</span>
+        </a>
+      </li>
+
+      <!-- Ejercicio 4: el que acabo de hacer. La carpeta se llama "ejercicio 4" en minúsculas
+           y hay que escribirlo igual porque GitHub Pages distingue mayúsculas de minúsculas.
+           Empieza por la página principal, que enlaza con la secundaria -->
+      <li>
+        <a class="practica" href="ejercicio 4/principal.html">
+          <svg class="carpeta" viewBox="0 0 52 42" aria-hidden="true">
+            <path d="M2 6a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder-back)"/>
+            <path d="M2 14a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder)"/>
+          </svg>
+          <div class="texto">
+            <strong>Ejercicio 4</strong>
+            <span>Práctica 3: enlaces, menús con nav y estilos CSS</span>
+          </div>
+          <span class="abrir">Abrir</span>
+        </a>
+      </li>
+
+      <!-- Empezar -->
+      <li>
+        <a class="practica" href="empezar/index.html">
+          <svg class="carpeta" viewBox="0 0 52 42" aria-hidden="true">
+            <path d="M2 6a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder-back)"/>
+            <path d="M2 14a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder)"/>
+          </svg>
+          <div class="texto">
+            <strong>Empezar</strong>
+            <span>Ejercicio de práctica</span>
+          </div>
+          <span class="abrir">Abrir</span>
+        </a>
+      </li>
+      <!--Examen Práctico de Aplicaciones Web-->
+      <li>
+        <a class="practica" href="Examen Practico AW/examen.html">
+          <svg class="carpeta" viewBox="0 0 52 42" aria-hidden="true">
+            <path d="M2 6a4 4 0 0 1 4-4h14l6 6h20a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder-back)"/>
+            <path d="M2 14a4 4 0 0 1 4-4h40a4 4 0 0 1 4 4v22a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="var(--folder)"/>
+          </svg>
+          <div class="texto">
+            <strong>Examen AW</strong>
+            <span>Examen Tema 4</span>
+          </div>
+          <span class="abrir">Abrir</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
