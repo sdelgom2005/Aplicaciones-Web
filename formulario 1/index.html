@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soporte técnico: abrir incidencia</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <main>
+    <div class="ventana">
+
+      <div class="barra" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <p>soporte-tecnico</p>
+      </div>
+
+      <form id="incidencia" action="procesar.php" method="post" enctype="multipart/form-data">
+        <h1>Abrir una incidencia</h1>
+        <p class="intro">Cuéntanos qué le pasa a tu equipo y el departamento de informática lo revisará.</p>
+
+        <div class="fila">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="nombre@ejemplo.es" required>
+          </div>
+        </div>
+
+        <div class="fila">
+          <div class="campo">
+            <label for="equipo">Equipo afectado</label>
+            <input type="text" id="equipo" name="equipo" placeholder="Aula 2, PC 14" required>
+          </div>
+          <div class="campo">
+            <label for="categoria">Categoría</label>
+            <select id="categoria" name="categoria">
+              <option value="hardware" selected>Hardware</option>
+              <option value="software">Software</option>
+              <option value="red">Red e internet</option>
+              <option value="cuenta">Cuenta y contraseña</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Prioridad</legend>
+          <div class="chips">
+            <label><input type="radio" name="prioridad" value="baja"> Baja</label>
+            <label><input type="radio" name="prioridad" value="media" checked> Media</label>
+            <label><input type="radio" name="prioridad" value="alta"> Alta</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Síntomas</legend>
+          <div class="chips">
+            <label><input type="checkbox" name="sintomas" value="no-enciende"> No enciende</label>
+            <label><input type="checkbox" name="sintomas" value="sin-red"> Sin red</label>
+            <label><input type="checkbox" name="sintomas" value="lento" checked> Va muy lento</label>
+            <label><input type="checkbox" name="sintomas" value="error"> Mensaje de error</label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label for="descripcion">Descripción del problema</label>
+          <textarea id="descripcion" name="descripcion" rows="5" minlength="10"
+                    placeholder="¿Qué pasó? ¿Desde cuándo? ¿Qué estabas haciendo?" required></textarea>
+        </div>
+
+        <div class="campo">
+          <label for="captura">Captura de pantalla (opcional)</label>
+          <input type="file" id="captura" name="captura" accept="image/*">
+        </div>
+
+        <div class="botones">
+          <button type="submit">Enviar incidencia</button>
+          <button type="reset" class="secundario">Borrar</button>
+        </div>
+      </form>
+
+    </div>
+  </main>
+
+</body>
+</html>

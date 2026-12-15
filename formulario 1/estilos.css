@@ -1,0 +1,43 @@
+/* ESTILOS MÍNIMOS DEL FORMULARIO */
+
+/* Fuente de la página */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Formulario centrado y con ancho limitado */
+.ventana {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Barra decorativa oculta */
+.barra {
+  display: none;
+}
+
+/* Etiquetas encima de cada campo */
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+/* Campos a todo el ancho */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+}
+
+/* Radios y casillas en línea */
+.chips label {
+  display: inline;
+  margin-right: 10px;
+}
+
+/* Botones con un poco de separación */
+button {
+  margin-top: 15px;
+  padding: 8px 16px;
+}
